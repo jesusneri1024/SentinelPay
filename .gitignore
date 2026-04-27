@@ -1,0 +1,25 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings.user
+
+## Logs
+logs/
+*.log
+
+## Secrets / config local
+appsettings.Development.json
+**/secrets.json
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Rider / JetBrains
+.idea/
+
+## VSCode
+.vscode/
